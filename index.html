@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sostieni FINIS · Cortometraggio storico</title>
+  <meta name="description" content="FINIS è un cortometraggio storico ambientato nella Gallia Cisalpina del II secolo a.C., da girare nei boschi del Piemonte. Aiutaci a realizzarlo con una donazione.">
+  <meta name="theme-color" content="#191919">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sostieni FINIS · Cortometraggio storico">
+  <meta property="og:description" content="Un legionario sperduto nei boschi della Gallia Cisalpina. Aiutaci a portare FINIS sul set.">
+  <meta property="og:url" content="https://frenelstudio.github.io/finis/">
+  <meta property="og:image" content="https://frenelstudio.github.io/finis/assets/og.jpg">
+  <meta property="og:locale" content="it_IT">
+  <link rel="canonical" href="https://frenelstudio.github.io/finis/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/im-fell-double-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="salta" href="#sostieni">Vai alle donazioni</a>
+
+  <header class="copertina">
+    <div class="copertina-testo">
+      <p class="tagline">Quale forza ci serve per poter varcare un confine?</p>
+      <h1>Finis</h1>
+      <p class="sotto">Un cortometraggio storico da girare nei boschi del Piemonte. Aiutaci a portarlo sul set.</p>
+      <p class="crediti-brevi">Regia di Andrea D'Eredità<br>Da una storia di Raffaele Lamorte</p>
+      <a class="bottone" href="#sostieni">Sostieni il film</a>
+    </div>
+  </header>
+
+  <main class="corpo">
+    <section class="film" aria-labelledby="titolo-film">
+      <h2 id="titolo-film">Il film</h2>
+      <p class="logline">Un legionario della media Repubblica romana si ritrova sperduto in un bosco dopo un violento attacco celtico. Solo e ferito, viene soccorso da una ragazza celtica che, in cambio, gli chiede di salvare la sorella minore dal destino di guerra e morte a cui la sua ex tribù vuole condannarla.</p>
+      <p class="testo">Siamo nella Gallia Cisalpina del II secolo a.C. I dialoghi sono in latino, scenografie e costumi sono ricostruiti sui reperti archeologici del Piemonte. Le riprese sono previste tra fine luglio e inizio agosto 2027.</p>
+    </section>
+
+    <section class="modulo" id="sostieni" aria-labelledby="titolo-sostieni" tabindex="-1">
+      <img class="gladio" src="assets/gladio-h.png" alt="" width="480" height="53" loading="lazy" decoding="async">
+      <h2 id="titolo-sostieni">Sostieni il film</h2>
+      <p class="testo">Scegli come donare.</p>
+
+      <div class="metodi">
+        <a class="metodo principale" id="btn-pdb" href="#" target="_blank" rel="noopener">
+          <strong>Produzioni dal Basso</strong>
+          <span>Carta, PayPal o bonifico. Lì trovi anche le ricompense.</span>
+        </a>
+
+        <button class="metodo" type="button" id="btn-satispay" aria-expanded="false" aria-controls="pannello-satispay">
+          <strong>Satispay</strong>
+          <span>Dall'app, in pochi secondi</span>
+        </button>
+        <div class="pannello" id="pannello-satispay" hidden>
+          <p class="grande">Apri Satispay e dona l'importo che preferisci.</p>
+          <div class="qr-satispay" id="qr-satispay">
+            <img alt="QR code Satispay" width="132" height="132">
+            <p>Dal computer? Inquadra il QR con la fotocamera del telefono: si apre Satispay.</p>
+          </div>
+          <p class="nota" id="nota-satispay">Il pagamento arriva sul conto Satispay di <span id="intestatario-satispay"></span>.</p>
+          <div class="azioni">
+            <a class="metodo stretto" id="apri-satispay" href="#" target="_blank" rel="noopener"><strong>Apri Satispay</strong></a>
+            <a class="secondario" href="grazie.html">Ho donato</a>
+          </div>
+        </div>
+
+        <button class="metodo" type="button" id="btn-bonifico" aria-expanded="false" aria-controls="pannello-bonifico">
+          <strong>Bonifico</strong>
+          <span>Direttamente sul conto di OFM Company</span>
+        </button>
+        <div class="pannello" id="pannello-bonifico" hidden>
+          <dl class="dati">
+            <div><dt>Intestatario</dt><dd id="intestatario"></dd></div>
+            <div><dt>IBAN</dt><dd><span id="iban" class="iban"></span><button class="copia" type="button" data-copia="iban">Copia</button></dd></div>
+            <div><dt>Causale</dt><dd><span id="causale"></span><button class="copia" type="button" data-copia="causale">Copia</button></dd></div>
+          </dl>
+          <div class="azioni">
+            <a class="secondario" href="grazie.html">Ho donato</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="sicuro">I pagamenti avvengono su Produzioni dal Basso, su Satispay o dalla tua banca. Questa pagina non vede né salva i tuoi dati.</p>
+    </section>
+
+    <section class="usi" aria-labelledby="titolo-usi">
+      <h2 id="titolo-usi">A cosa servono le donazioni</h2>
+      <ul>
+        <li>Costumi ricostruiti sui reperti archeologici</li>
+        <li>Armi e oggetti di scena</li>
+        <li>Trasporti verso i boschi e le location</li>
+        <li>Vitto per la troupe e il cast</li>
+      </ul>
+    </section>
+
+    <section class="crediti" aria-labelledby="titolo-crediti">
+      <img class="albero" src="assets/albero.png" alt="Logo di FINIS: un albero con un gladio conficcato nel tronco" width="400" height="376" loading="lazy" decoding="async">
+      <h2 id="titolo-crediti" class="nascosto">Crediti</h2>
+      <p class="righe">
+        Regia di Andrea D'Eredità<br>
+        Da una storia di Raffaele Lamorte<br>
+        Sceneggiatura di Raffaele Lamorte e Andrea D'Eredità
+      </p>
+      <p class="prodotto">Prodotto da</p>
+      <div class="loghi">
+        <img src="assets/frenel-w.svg" alt="Frenél Studio" width="168" height="150" loading="lazy" decoding="async">
+        <img src="assets/ofm-w.png" alt="OFM Company" width="260" height="239" loading="lazy" decoding="async">
+      </div>
+
+      <div class="social">
+        <p>Segui il film</p>
+        <a class="social-link" data-social="frenel" href="https://www.instagram.com/frenelstudio/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.9 5.9 0 0 0-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.45 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+          <span>Frenél Studio</span>
+        </a>
+        <a class="social-link" data-social="ofm" href="https://www.instagram.com/ofmcompany/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.9 5.9 0 0 0-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.45 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+          <span>OFM Company</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>FINIS è prodotto da Frenél Studio e OFM&nbsp;Company&nbsp;·&nbsp;Torino</p>
+    <p>Le donazioni vanno a OFM Company e non sono fiscalmente deducibili.</p>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
